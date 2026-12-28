@@ -14,5 +14,5 @@ gem "vault"
 gem "carrierwave"
 gem "sqlite3", platform: :ruby
 gem "pg", platform: :ruby
-gem "google-cloud-kms", platform: :ruby
+# gem "google-cloud-kms", platform: :ruby
 gem "sqlite3-ffi", platform: :jruby
